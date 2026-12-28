@@ -12,6 +12,8 @@ Private beta
 
 ---
 
+![NogorPay](cover.webp)
+
 ## Overview
 
 NogorPay is a virtual card solution built for online payments where a physical card is not practical - designed around simple issuance and clear spending control.
@@ -29,8 +31,6 @@ Google Apps Script - Google Sheets - web app
 ## My role
 
 Product design and build, from payment workflow to interface.
-
-<!-- Screenshots: add an images/ folder and reference them here. Blur client/internal data before publishing. -->
 
 ---
 
